@@ -327,6 +327,14 @@ h4{margin:0 0 10px;font:600 16px/1.35 var(--sans)}
 .clist a:last-child{border-bottom:0}
 .clist a:hover span{text-decoration:underline;text-underline-offset:4px}
 .clist i{font-style:normal;font:400 12px/1.9 var(--mono);color:var(--ink-3)}
+.hub{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.hub-c{--pad:24px;display:flex;flex-direction:column}
+.hub-c .no{font:500 12px/20px var(--mono);color:var(--ink-3)}
+.hub-c b{display:block;margin:8px 0 6px;font:500 21px/1.2 var(--display);letter-spacing:-.02em}
+.frame.hub-c p.d{margin:0 0 20px;font-size:14px;line-height:1.45}
+.hub-c .clist{margin-top:auto}
+.hub-c .clist a > span{white-space:nowrap}
+.hub-c .clist i{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .foot{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:34px 4px 110px;font-size:13.5px;color:var(--ink-3)}
 .foot button{background:none;border:0;padding:6px 0;cursor:pointer;color:var(--ink-2);text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:4px}
 .foot button:hover{color:var(--ink)}
@@ -482,6 +490,7 @@ html.rulers #rul{opacity:1}
   .tp{grid-template-columns:minmax(0,1fr);gap:24px}
   .strip{justify-content:flex-start}
   .hooks{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hub{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:860px){
   .nav nav{display:none}
@@ -556,6 +565,7 @@ html.rulers #rul{opacity:1}
     <span data-uk>Роман Сарваді</span><span data-en>Roman Sarvadi</span>
   </a>
   <nav aria-label="Розділи">
+    <a href="#links"><span data-uk>Посилання</span><span data-en>Links</span></a>
     <a href="#about"><span data-uk>Про мене</span><span data-en>About</span></a>
     <a href="#vyrii">Vyrii</a>
     <a href="#onix">Onix</a>
@@ -608,13 +618,57 @@ html.rulers #rul{opacity:1}
 
     <div class="hero-side">
       <a class="idx" data-l="frame" href="#vyrii"><span class="no">01</span><span class="tg"><span data-uk>Власний продукт</span><span data-en>Own product</span></span><b data-l="type">Vyrii</b><span class="d" data-l="type" data-uk>Маркетплейс послуг і товарів міста: iOS, Android і веб з однієї кодової бази.</span><span class="d" data-l="type" data-en>A city marketplace of services and goods: iOS, Android and web from one codebase.</span></a>
-      <a class="idx" data-l="frame" href="#onix"><span class="no">02</span><span class="tg"><span data-uk>Робота</span><span data-en>Job</span></span><b data-l="type">Onix Systems</b><span class="d" data-l="type" data-uk>Бекенд на PHP і дизайн фічі програми лояльності.</span><span class="d" data-l="type" data-en>PHP backend and design of a loyalty programme feature.</span></a>
+      <a class="idx" data-l="frame" href="#onix"><span class="no">02</span><span class="tg"><span data-uk>Робота</span><span data-en>Job</span></span><b data-l="type">Onix Systems</b><span class="d" data-l="type" data-uk>Бекенд на PHP, React Native і дизайн інтерфейсів.</span><span class="d" data-l="type" data-en>PHP backend, React Native and interface design.</span></a>
       <a class="idx" data-l="frame" href="#flowers"><span class="no">03</span><span class="tg"><span data-uk>У продакшені</span><span data-en>In production</span></span><b data-l="type" data-uk>«Між нами»</b><b data-l="type" data-en>Mizh Namy</b><span class="d" data-l="type" data-uk>Платформа для квіткової крамниці: Telegram Mini App і кабінет власника.</span><span class="d" data-l="type" data-en>A platform for a flower shop: a Telegram Mini App and an owner dashboard.</span></a>
     </div>
   </div>
 </section>
 
 <div class="mq" data-l="frame" aria-hidden="true"><div class="mq-t"><span>UI/UX</span><i></i><span>Figma</span><i></i><span>React Native</span><i></i><span>TypeScript</span><i></i><span>PHP</span><i></i><span>Laravel</span><i></i><span>Node.js</span><i></i><span>PostgreSQL</span><i></i><span>Telegram Mini Apps</span><i></i><span>Design systems</span><i></i><span>UI/UX</span><i></i><span>Figma</span><i></i><span>React Native</span><i></i><span>TypeScript</span><i></i><span>PHP</span><i></i><span>Laravel</span><i></i><span>Node.js</span><i></i><span>PostgreSQL</span><i></i><span>Telegram Mini Apps</span><i></i><span>Design systems</span><i></i></div></div>
+
+<section class="sec" id="links">
+  <p class="kick" data-l="type" data-uk>Посилання</p>
+  <p class="kick" data-l="type" data-en>Links</p>
+  <h2 data-l="type" data-uk>Усі роботи в одному місці</h2>
+  <h2 data-l="type" data-en>All my work in one place</h2>
+  <div class="block">
+    <div class="fname" data-l="text"><span><span data-uk>Відкрити й подивитись</span><span data-en>Open and try</span></span><i class="dim"></i></div>
+    <div class="hub">
+      <div class="frame hub-c" data-l="frame">
+        <span class="no">01</span>
+        <b data-l="type">Vyrii</b>
+        <p class="d" data-l="type" data-uk>Власний застосунок: маркетплейс послуг і товарів міста.</p>
+        <p class="d" data-l="type" data-en>My own app: a city marketplace of services and goods.</p>
+        <div class="clist">
+          <a data-l="text" href="https://app.vyrii.com.ua/" target="_blank" rel="noopener"><span><span data-uk>Вебзастосунок</span><span data-en>Web app</span></span><i>app.vyrii.com.ua</i></a>
+          <a data-l="text" href="https://apps.apple.com/ua/app/id6812688283" target="_blank" rel="noopener"><span>App Store</span><i>iOS</i></a>
+          <a data-l="text" href="https://vyrii.com.ua/" target="_blank" rel="noopener"><span><span data-uk>Лендинг</span><span data-en>Landing</span></span><i>vyrii.com.ua</i></a>
+        </div>
+      </div>
+      <div class="frame hub-c" data-l="frame">
+        <span class="no">02</span>
+        <b data-l="type" data-uk>Портфоліо у Figma</b>
+        <b data-l="type" data-en>Figma portfolio</b>
+        <p class="d" data-l="type" data-uk>Макети, екрани й дизайн-роботи в одному файлі.</p>
+        <p class="d" data-l="type" data-en>Layouts, screens and design work in one file.</p>
+        <div class="clist">
+          <a data-l="text" href="https://www.figma.com/design/2evt2stRCB1pQFjfOjIkJQ/Portfolio---public" target="_blank" rel="noopener"><span><span data-uk>Відкрити файл</span><span data-en>Open the file</span></span><i>figma.com</i></a>
+        </div>
+      </div>
+      <div class="frame hub-c" data-l="frame">
+        <span class="no">03</span>
+        <b data-l="type" data-uk>«Між нами»</b>
+        <b data-l="type" data-en>Mizh Namy</b>
+        <p class="d" data-l="type" data-uk>Квіткова крамниця в продакшені: бот із Mini App і сайт.</p>
+        <p class="d" data-l="type" data-en>A flower shop in production: a bot with a Mini App and a website.</p>
+        <div class="clist">
+          <a data-l="text" href="https://t.me/mizhnamukvitu_bot" target="_blank" rel="noopener"><span><span data-uk>Telegram-бот</span><span data-en>Telegram bot</span></span><i>@mizhnamukvitu_bot</i></a>
+          <a data-l="text" href="https://mizhnamykvity.cliqo.com.ua" target="_blank" rel="noopener"><span><span data-uk>Сайт крамниці</span><span data-en>Shop website</span></span><i>mizhnamykvity.cliqo.com.ua</i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section class="sec" id="about">
   <p class="kick" data-l="type" data-uk>Про мене</p>
@@ -805,15 +859,14 @@ html.rulers #rul{opacity:1}
   <p class="kick" data-l="type" data-uk>Комерційний досвід</p>
   <p class="kick" data-l="type" data-en>Commercial experience</p>
   <h2 data-l="type">Onix Systems</h2>
-  <p class="lede" data-l="type" data-uk>Прийшов стажером у січні 2026, у травні оформили офіційно. Працюю над продакшн-продуктом для мережі роздрібних магазинів: мобільний застосунок, Telegram Mini App і програма лояльності.</p>
-  <p class="lede" data-l="type" data-en>I joined as an intern in January 2026 and was hired officially in May. I work on a production product for a retail chain: a mobile app, a Telegram Mini App and a loyalty programme.</p>
+  <p class="lede" data-l="type" data-uk>Комерційна розробка з січня 2026: бекенд на PHP, React Native і дизайн інтерфейсів у продуктовій команді.</p>
+  <p class="lede" data-l="type" data-en>Commercial development since January 2026: PHP backend, React Native and interface design in a product team.</p>
   <div class="block">
     <div class="fname" data-l="text"><span><span data-uk>Січень 2026 - зараз</span><span data-en>January 2026 - present</span></span><i class="dim"></i></div>
     <div class="frame" data-l="frame">
       <ol class="path">
         <li data-l="frame"><b><span data-uk>Січень</span><span data-en>January</span></b><span data-uk>Стажування, бекенд на PHP</span><span data-en>Internship, PHP backend</span></li>
-        <li data-l="frame"><b><span data-uk>Травень</span><span data-en>May</span></b><span data-uk>Офіційне оформлення</span><span data-en>Hired officially</span></li>
-        <li data-l="frame"><b><span data-uk>Червень</span><span data-en>June</span></b><span data-uk>Напрям React Native і дизайн фічі</span><span data-en>React Native track and feature design</span></li>
+        <li data-l="frame"><b><span data-uk>Червень</span><span data-en>June</span></b><span data-uk>React Native і дизайн інтерфейсів</span><span data-en>React Native and interface design</span></li>
       </ol>
       <div class="two">
         <div class="stack">
@@ -826,40 +879,34 @@ html.rulers #rul{opacity:1}
             <li data-l="type" data-en>I move legacy procedural code to OOP using the Factory Method and Strategy patterns.</li>
             <li data-l="type" data-uk>Оптимізую SQL-запити в PostgreSQL, прибираю N+1 через eager loading.</li>
             <li data-l="type" data-en>I optimise SQL queries in PostgreSQL and remove N+1 problems with eager loading.</li>
-            <li data-l="type" data-uk>Роблю ендпоінти для AI-бота підтримки: короткі валідовані JSON-відповіді, інтеграція зі службою підтримки.</li>
-            <li data-l="type" data-en>I build endpoints for an AI support bot: short validated JSON responses and a service desk integration.</li>
+            <li data-l="type" data-uk>Інтегрую зовнішні сервіси через API з валідацією відповідей.</li>
+            <li data-l="type" data-en>I integrate external services through APIs with validated responses.</li>
             <li data-l="type" data-uk>Покриваю код тестами на PHPUnit, працюю із суворою типізацією, Docker і Docker Compose.</li>
             <li data-l="type" data-en>I cover code with PHPUnit tests and work with strict typing, Docker and Docker Compose.</li>
-            <li data-l="type" data-uk>Проходжу регулярне код-рев’ю з менторами, оцінюю задачі разом із PM.</li>
-            <li data-l="type" data-en>I go through regular code review with mentors and estimate tasks together with the PM.</li>
           </ul>
         </div>
         <div class="stack">
           <p class="sub4" data-l="type" data-uk>Дизайн, 5 місяців</p>
           <p class="sub4" data-l="type" data-en>Design, 5 months</p>
           <ul class="ul">
-            <li data-l="type" data-uk>Вів дизайн фічі програми лояльності: накопичувальні штампи за покупки.</li>
-            <li data-l="type" data-en>I owned the design of a loyalty feature: collectable stamps for purchases.</li>
-            <li data-l="type" data-uk>Вісім задач у Jira, близько 30 екранів і станів.</li>
-            <li data-l="type" data-en>Eight Jira tasks, around 30 screens and states.</li>
-            <li data-l="type" data-uk>Зібрав у Figma набір компонентів на 15 варіантів і правила компонування для команди.</li>
-            <li data-l="type" data-en>I built a Figma component set with 15 variants and layout rules for the team.</li>
-            <li data-l="type" data-uk>Рішення узгоджував напряму з PM і маркетингом. Частину початкових вимог після обговорення переписали.</li>
-            <li data-l="type" data-en>I agreed decisions directly with the PM and marketing. Part of the initial requirements was rewritten after discussion.</li>
-            <li data-l="type" data-uk>Готував макети з думкою про передачу в розробку, бо знаю, як вони стають кодом.</li>
-            <li data-l="type" data-en>I prepared layouts with developer handoff in mind, because I know how they turn into code.</li>
+            <li data-l="type" data-uk>Проєктую екрани й стани фіч у Figma: від чернетки до готових макетів.</li>
+            <li data-l="type" data-en>I design feature screens and states in Figma, from the first sketch to final layouts.</li>
+            <li data-l="type" data-uk>Збираю компоненти з варіантами й правила компонування.</li>
+            <li data-l="type" data-en>I build components with variants and layout rules.</li>
+            <li data-l="type" data-uk>Готую макети з думкою про передачу в розробку, бо знаю, як вони стають кодом.</li>
+            <li data-l="type" data-en>I prepare layouts with developer handoff in mind, because I know how they turn into code.</li>
           </ul>
         </div>
       </div>
       <div class="take" data-l="frame">
         <p class="sub4" data-uk>Що з цього забираю</p>
         <p class="sub4" data-en>What I take from it</p>
-        <p data-uk>Код-рев’ю, роботу з тікетами й оцінками, розмову з PM і маркетингом мовою продукту, а не тільки задач.</p>
-        <p data-en>Code review, working with tickets and estimates, and talking to a PM and marketing in the language of the product, not only of tasks.</p>
+        <p data-uk>Командну розробку: код-рев’ю, задачі з оцінками й макети, які доходять до коду без втрат.</p>
+        <p data-en>Team development: code review, estimated tasks and layouts that reach the code without losing anything.</p>
       </div>
       <ul class="chips" data-l="text"><li>PHP</li><li>Laravel</li><li>Hyperf</li><li>Swoole</li><li>PostgreSQL</li><li>Docker</li><li>PHPUnit</li><li>React Native</li><li>Figma</li><li>Jira</li></ul>
-      <p class="note" data-l="type" data-uk>Назви клієнтських продуктів і макети під NDA, тому їх тут немає.</p>
-      <p class="note" data-l="type" data-en>Client product names and mockups are under NDA, so they are not shown here.</p>
+      <p class="note" data-l="type" data-uk>Клієнти, деталі проєктів і макети під NDA, тому їх тут немає.</p>
+      <p class="note" data-l="type" data-en>Clients, project details and mockups are under NDA, so they are not shown here.</p>
     </div>
   </div>
 </section>
@@ -965,7 +1012,7 @@ html.rulers #rul{opacity:1}
           <div class="when"><span data-uk>Січень 2026</span><span data-en>January 2026</span></div>
           <div>
             <h4><span data-uk>Стажування в Onix Systems</span><span data-en>Internship at Onix Systems</span></h4>
-            <p><span data-uk>PHP, Laravel, Hyperf і Swoole з менторами та регулярним код-рев’ю. Через чотири місяці оформили офіційно.</span><span data-en>PHP, Laravel, Hyperf and Swoole with mentors and regular code review. Hired officially four months later.</span></p>
+            <p><span data-uk>Бекенд на PHP, Laravel, Hyperf і Swoole, регулярне код-рев’ю.</span><span data-en>Backend with PHP, Laravel, Hyperf and Swoole, regular code review.</span></p>
           </div>
         </li>
         <li data-l="text">
