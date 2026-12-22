@@ -1,0 +1,36 @@
+#playTour[hidden]{display:none}
+.lab{scroll-margin-top:90px;margin:64px 0 30px;font-family:var(--sans)}
+.lab-intro{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.lab-intro h3{font:700 clamp(28px,4vw,52px)/1.12 var(--display);letter-spacing:-.055em}
+.lab-intro p{color:var(--ink-2);max-width:43ch}
+.lab button,.lab select{cursor:pointer;font:600 15px var(--sans);border:1px solid currentColor;border-radius:10px;padding:10px 14px;color:inherit;background:transparent}
+.lab button:hover{transform:translateY(-2px)}
+.lab button:focus-visible,.lab select:focus-visible{outline:3px solid #008dff;outline-offset:3px}
+.lab-tabs{margin:24px 0 12px;display:flex;gap:7px}
+.lab-tabs button{border-color:var(--line-2)}
+.lab-tabs [aria-pressed=true]{background:var(--ink);color:var(--canvas)}
+#sandbox{border-radius:22px;overflow:hidden}
+.lab-scene{min-height:430px;display:grid;align-content:center;padding:38px 6%;font-size:16px}
+.lab-sheet{margin:auto;width:min(100%,570px);padding:26px;box-shadow:0 20px 45px #15254222;border-radius:21px;animation:sheet .4s ease-out}
+.lab-row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 0}
+.lab-sheet h4{font:700 24px var(--sans);letter-spacing:-.04em;margin:0 0 10px}
+.lab-sheet small{font:500 12px var(--mono)}
+.lab-scene.ai{background:radial-gradient(ellipse at 80% 100%,#ffc799,transparent 60%),linear-gradient(145deg,#194141,#97a7a3)}
+.ai .lab-sheet{background:#101817;color:#f8fbfa;animation-name:unfold;transform-origin:top}
+.ai .lab-row{border-top:1px solid #37534f}
+.ai b{color:#89e6cf}
+.ai .lab-meter{width:100%;height:5px;border-radius:5px;background:#344344}
+.lab-meter i{display:block;height:100%;border-radius:inherit;transform-origin:left;animation:grow .6s ease-out}
+.ride{background:linear-gradient(135deg,#242833,#111317);color:#141c1b}
+.ride .lab-sheet{background:#f5f7ee;max-width:440px;border-radius:3px;animation-name:receipt}
+.ride .lab-row{border-bottom:1px dashed #9baca4}
+.ride button{background:#c3fa85;color:#142615;margin-top:14px}
+@keyframes sheet{from{opacity:0;transform:translateX(12px)}}
+@keyframes unfold{from{opacity:0;transform:scale(.94)}}
+@keyframes receipt{from{opacity:0;transform:translateY(-18px)}}
+@keyframes grow{from{transform:scaleX(0)}}
+@media(max-width:620px){.lab-scene{padding:18px 9px}.lab-sheet{padding:15px}.lab-tabs button{font-size:13px;padding:9px 10px}.lab-row{font-size:14px}.lab select{max-width:100%}}
+@media(prefers-reduced-motion:reduce){.lab .lab-sheet,.lab-meter i{animation:none}.lab button:hover{transform:none}}
+
+#playTour{background:var(--frame);color:var(--ink);cursor:pointer}
+@media(max-width:560px){.role{font-size:11px;max-width:100%}.cta .btn{min-width:0}.lab-tabs{flex-wrap:wrap}html{overflow-x:clip}}
