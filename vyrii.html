@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="uk" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vyrii, кейс - Роман Сарваді</title>
+<meta name="description" content="Як я спроєктував Vyrii: шлях до запису, стани екранів, три рішення з причинами й дизайн-система.">
+<meta property="og:title" content="Vyrii, кейс - Роман Сарваді">
+<meta property="og:description" content="Шлях до запису, стани екранів, три рішення з причинами й дизайн-система.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://whxrxmysxxl.github.io/vyrii.html">
+<meta property="og:image" content="https://whxrxmysxxl.github.io/shots/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0a0b'/%3E%3Crect x='9.5' y='9.5' width='13' height='13' fill='none' stroke='%230d99ff' stroke-width='1.5'/%3E%3Cg fill='%23fff' stroke='%230d99ff'%3E%3Crect x='7' y='7' width='5' height='5'/%3E%3Crect x='20' y='7' width='5' height='5'/%3E%3Crect x='7' y='20' width='5' height='5'/%3E%3Crect x='20' y='20' width='5' height='5'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&family=JetBrains+Mono:wght@500&family=Onest:wght@400;500;600&family=Unbounded:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="case.css">
+<script src="case.js" defer></script>
+<script>
+(function () {
+  var d = document.documentElement;
+  try {
+    var l = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang'), t = localStorage.getItem('theme');
+    if (l === 'en' || l === 'uk') d.lang = l;
+    if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+<a class="skip" href="#top"><span data-uk>До змісту</span><span data-en>Skip to content</span></a>
+<header class="nav">
+  <a class="brand" href="index.html" style="gap:9px">
+    <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="4.5" y="4.5" width="11" height="11" fill="none" stroke="#0d99ff"/><g fill="#fff" stroke="#0d99ff"><rect x="2.5" y="2.5" width="4" height="4"/><rect x="13.5" y="2.5" width="4" height="4"/><rect x="2.5" y="13.5" width="4" height="4"/><rect x="13.5" y="13.5" width="4" height="4"/></g></svg><span data-uk>Роман Сарваді</span><span data-en>Roman Sarvadi</span></a>
+  <a href="index.html#links"><span data-uk>Усі роботи</span><span data-en>All work</span></a>
+  <a href="#decisions"><span data-uk>Рішення</span><span data-en>Decisions</span></a>
+  <a href="#system"><span data-uk>Дизайн-система</span><span data-en>Design system</span></a>
+  <button id="lang" type="button">EN</button>
+  <button id="theme" type="button"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.75a6.25 6.25 0 0 1 0 12.5z" fill="currentColor"/></svg></button>
+</header>
+
+<main class="wrap" id="top">
+<section class="cover">
+  <div class="cover-copy">
+    <p class="mark"><svg viewBox="11 5 42 57" aria-hidden="true"><defs><clipPath id="pin"><path d="M32 61 C22 45 12 37 12 26 A20 20 0 1 1 52 26 C52 37 42 45 32 61 Z"/></clipPath></defs><path d="M32 61 C22 45 12 37 12 26 A20 20 0 1 1 52 26 C52 37 42 45 32 61 Z" fill="#0f1a24"/><g clip-path="url(#pin)" fill="#e8b06a"><rect x="20" y="26" width="7" height="12"/><rect x="29" y="18" width="8" height="20"/><rect x="39" y="29" width="6" height="9"/><rect x="18" y="39" width="28" height="3"/><circle cx="44" cy="18" r="5" fill="#fff"/></g></svg>Vyrii</p>
+    <h1><span data-uk>Усе місто в одному застосунку</span><span data-en>The whole city in one app</span></h1>
+    <p class="cover-lead"><span data-uk>Vyrii допомагає знайти барбершоп, салон чи СТО в Кропивницькому, подивитися ціни й записатися на час. Я придумав його, спроєктував і довів до App Store.</span><span data-en>Vyrii helps people in Kropyvnytskyi find a barbershop, salon or car service, check prices and book a time. I came up with it, designed it and took it to the App Store.</span></p>
+    <div class="acts">
+      <a class="btn solid" href="https://apps.apple.com/ua/app/id6812688283" target="_blank" rel="noopener"><span data-uk>Відкрити в App Store</span><span data-en>Open in the App Store</span></a>
+      <a class="btn" href="https://www.figma.com/design/2evt2stRCB1pQFjfOjIkJQ/Portfolio---public?node-id=2097-52" target="_blank" rel="noopener"><span data-uk>Макети у Figma</span><span data-en>Figma file</span></a>
+    </div>
+  </div>
+  <div class="cover-shots">
+    <img src="shots/case-vyrii-home.webp" width="720" height="1561" alt="Головний екран Vyrii з категоріями послуг" data-alt-uk="Головний екран Vyrii з категоріями послуг" data-alt-en="Vyrii home screen with service categories" decoding="async">
+    <img src="shots/case-vyrii-map.webp" width="720" height="1561" alt="Карта Vyrii із закладами міста" data-alt-uk="Карта Vyrii із закладами міста" data-alt-en="Vyrii map with city venues" decoding="async">
+  </div>
+</section>
+
+<dl class="facts">
+  <div><dt><span data-uk>Роль</span><span data-en>Role</span></dt><dd><span data-uk>Дизайн і розробка, сам</span><span data-en>Design and development, solo</span></dd></div>
+  <div><dt><span data-uk>Період</span><span data-en>Period</span></dt><dd><span data-uk>Липень 2026 - зараз</span><span data-en>July 2026 - now</span></dd></div>
+  <div><dt><span data-uk>Каталог</span><span data-en>Catalogue</span></dt><dd><span data-uk>133 заклади міста</span><span data-en>133 city venues</span></dd></div>
+  <div><dt><span data-uk>Де працює</span><span data-en>Where it runs</span></dt><dd><span data-uk>iOS в App Store, веб, Android у закритому тесті</span><span data-en>iOS on the App Store, web, Android in closed testing</span></dd></div>
+</dl>
+
+<section class="sec task">
+  <h2><span data-uk>Запис живе в директі й паперовому зошиті</span><span data-en>Bookings live in DMs and a paper notebook</span></h2>
+  <div>
+    <p><span data-uk>Клієнт пише ввечері, відповідь отримує зранку. Частина заявок губиться разом із перепискою.</span><span data-en>A customer writes in the evening and hears back in the morning. Some requests get lost along with the chat.</span></p>
+    <p><span data-uk>Власник не знає, скільки людей відкрили його сторінку й скільком не вистачило відповіді, щоб дійти до запису.</span><span data-en>The owner has no idea how many people opened the page and how many left because nobody answered.</span></p>
+  </div>
+</section>
+
+<section class="sec">
+  <h2><span data-uk>Шлях до запису і місця, де він ламається</span><span data-en>The way to a booking and where it breaks</span></h2>
+  <p class="lede"><span data-uk>Шість кроків легко намалювати, коли все йде добре. Тому окремо я проєктував моменти, коли щось пішло не так, і в кожному лишив наступну дію.</span><span data-en>Six steps are easy to draw when everything goes well. So I designed the moments when something goes wrong separately, and left a next step in each of them.</span></p>
+  <ol class="path"><li><span data-uk>Карта або каталог</span><span data-en>Map or catalogue</span></li><li><span data-uk>Сторінка закладу</span><span data-en>Venue page</span></li><li><span data-uk>Послуга</span><span data-en>Service</span></li><li><span data-uk>Час</span><span data-en>Time</span></li><li><span data-uk>Перевірка</span><span data-en>Review</span></li><li><span data-uk>Готово</span><span data-en>Done</span></li></ol>
+  <div class="states"><article><img src="shots/case-vyrii-empty.webp" width="600" height="1299" alt="За фільтром порожньо" data-alt-uk="За фільтром порожньо" data-alt-en="Nothing matches the filter" loading="lazy" decoding="async"><h3><span data-uk>За фільтром порожньо</span><span data-en>Nothing matches the filter</span></h3><p><span data-uk>Пишу, скільки коштує найближчий варіант, і даю скинути обмеження.</span><span data-en>I show what the closest option costs and offer to clear the limit.</span></p></article><article><img src="shots/case-vyrii-busy.webp" width="600" height="1299" alt="Час щойно зайняли" data-alt-uk="Час щойно зайняли" data-alt-en="The slot was just taken" loading="lazy" decoding="async"><h3><span data-uk>Час щойно зайняли</span><span data-en>The slot was just taken</span></h3><p><span data-uk>Одразу показую найближчий вільний час і два варіанти на завтра.</span><span data-en>I show the next free time right away, plus two options for tomorrow.</span></p></article><article><img src="shots/case-vyrii-full.webp" width="600" height="1299" alt="На сьогодні місць немає" data-alt-uk="На сьогодні місць немає" data-alt-en="Fully booked today" loading="lazy" decoding="async"><h3><span data-uk>На сьогодні місць немає</span><span data-en>Fully booked today</span></h3><p><span data-uk>Веду до іншого закладу або до перших вільних годин завтра.</span><span data-en>I lead to another venue or to the first free hours tomorrow.</span></p></article><article><img src="shots/case-vyrii-cancel.webp" width="600" height="1299" alt="Людина скасовує візит" data-alt-uk="Людина скасовує візит" data-alt-en="Someone cancels" loading="lazy" decoding="async"><h3><span data-uk>Людина скасовує візит</span><span data-en>Someone cancels</span></h3><p><span data-uk>Спершу пропоную перенести: вільний час видно на цьому ж екрані.</span><span data-en>I suggest moving the visit first, with a free time on the same screen.</span></p></article></div>
+  <p class="note"><span data-uk>Макети у Figma. Ціни, оцінка й час у них демонстраційні.</span><span data-en>Figma mockups. The prices, rating and times are sample data.</span></p>
+</section>
+
+<section class="sec" id="decisions">
+  <h2><span data-uk>Три рішення з журналу проєкту</span><span data-en>Three decisions from the project log</span></h2>
+  <p class="lede"><span data-uk>Кожне непросте рішення я записую разом із причиною. Ось три, які найкраще видно на екрані.</span><span data-en>I write down every hard decision together with the reason. These three are the easiest to see on screen.</span></p>
+
+  <article class="choice">
+    <h3><span data-uk>Чверть закладів ховалася на карті</span><span data-en>A quarter of the venues was hidden on the map</span></h3>
+    <div class="pair">
+      <figure><img src="shots/case-vyrii-pins-before.webp" width="530" height="374" alt="Було: кружечки закладів лежать купою один на одному" data-alt-uk="Було: кружечки закладів лежать купою один на одному" data-alt-en="Before: venue circles piled on top of each other" loading="lazy" decoding="async"><figcaption><span data-uk>Було. До нижніх кружечків не дістатися</span><span data-en>Before. The lower circles are out of reach</span></figcaption></figure>
+      <figure class="after"><img src="shots/case-vyrii-pins-after.webp" width="530" height="374" alt="Стало: краплі з вістрям і стоси з кількістю закладів" data-alt-uk="Стало: краплі з вістрям і стоси з кількістю закладів" data-alt-en="After: pointed pins and stacks with venue counts" loading="lazy" decoding="async"><figcaption><span data-uk>Стало. Той самий центр міста, масштаб трохи інший</span><span data-en>After. The same city centre, slightly different zoom</span></figcaption></figure>
+    </div>
+    <dl class="why"><div><dt><span data-uk>Було</span><span data-en>Before</span></dt><dd><span data-uk>37 зі 133 закладів стоять ближче ніж за 40 метрів один від одного. На карті вони злипалися в пляму.</span><span data-en>37 of 133 venues stand within 40 metres of each other. On the map they merged into a blob.</span></dd></div><div><dt><span data-uk>Вибрав</span><span data-en>Chose</span></dt><dd><span data-uk>Крапля показує точне місце, сусідні збираються в стос. Якщо вони розкидані, тап наближає карту. Якщо всі в одній будівлі, відкриває список.</span><span data-en>A pin points at the exact spot, and neighbours form a stack. If they are spread out, a tap zooms in. If they share a building, it opens a list.</span></dd></div><div><dt><span data-uk>Відкинув</span><span data-en>Rejected</span></dt><dd><span data-uk>Відкривати список, коли в групі багато закладів. На віддаленій карті в ньому опинилося б усе місто.</span><span data-en>Opening a list whenever a group is large. On a zoomed-out map it would contain the whole city.</span></dd></div></dl>
+  </article>
+
+  <article class="choice">
+    <h3><span data-uk>П’ять зірок, яких ніхто не ставив</span><span data-en>Five stars nobody gave</span></h3>
+    <div class="pair">
+      <figure><ul class="stars"><li><b><span data-uk>Барбершоп</span><span data-en>Barbershop</span></b><span><span class="fake">★ 5.0 (0)</span> · <span data-uk>вулиця Гоголя</span><span data-en>Hohol Street</span></span></li><li><b><span data-uk>Салон краси</span><span data-en>Beauty salon</span></b><span><span class="fake">★ 5.0 (0)</span> · <span data-uk>вулиця Шевченка</span><span data-en>Shevchenko Street</span></span></li><li><b><span data-uk>Шиномонтаж</span><span data-en>Tyre service</span></b><span><span class="fake">★ 5.0 (0)</span> · <span data-uk>вулиця Незалежності</span><span data-en>Nezalezhnosti Street</span></span></li></ul><figcaption><span data-uk>Було. П’ятірка в кожній картці</span><span data-en>Before. Five stars on every card</span></figcaption></figure>
+      <figure class="after"><ul class="stars"><li><b><span data-uk>Барбершоп</span><span data-en>Barbershop</span></b><span><span data-uk>вулиця Гоголя</span><span data-en>Hohol Street</span></span></li><li><b><span data-uk>Салон краси</span><span data-en>Beauty salon</span></b><span><span data-uk>вулиця Шевченка</span><span data-en>Shevchenko Street</span></span></li><li><b><span data-uk>Шиномонтаж</span><span data-en>Tyre service</span></b><span><span data-uk>вулиця Незалежності</span><span data-en>Nezalezhnosti Street</span></span></li></ul><figcaption><span data-uk>Стало. Немає відгуків, немає оцінки</span><span data-en>After. No reviews, no rating</span></figcaption></figure>
+    </div>
+    <dl class="why"><div><dt><span data-uk>Було</span><span data-en>Before</span></dt><dd><span data-uk>Усі 155 карток, які тоді були в каталозі, показували 5.0 без жодного відгуку. Це було початкове значення в базі.</span><span data-en>All 155 cards in the catalogue at the time showed 5.0 with no reviews. It was a default value in the database.</span></dd></div><div><dt><span data-uk>Вибрав</span><span data-en>Chose</span></dt><dd><span data-uk>Оцінка з’являється після першого відгуку. Сортування за рейтингом сховане, доки в категорії немає жодного.</span><span data-en>A rating appears after the first review. Sorting by rating stays hidden until the category has at least one.</span></dd></div><div><dt><span data-uk>Відкинув</span><span data-en>Rejected</span></dt><dd><span data-uk>Лишити як є. Однакова п’ятірка в усіх привчає не вірити цифрам, і справжня оцінка потім нічого не важить.</span><span data-en>Leaving it as is. The same score everywhere teaches people to distrust it, and a real rating later means nothing.</span></dd></div></dl>
+    <p class="note"><span data-uk>Картки перемальовано для кейсу, назви умовні.</span><span data-en>Cards redrawn for this case study, names are placeholders.</span></p>
+  </article>
+
+  <article class="choice">
+    <h3><span data-uk>Код, який людина переписувала дарма</span><span data-en>A code people retyped for nothing</span></h3>
+    <div class="login">
+      <ol class="steps">
+        <li><i></i><span data-uk>Набрати номер</span><span data-en>Enter a phone number</span></li>
+        <li><i></i><span data-uk>Відкрити бота в Telegram</span><span data-en>Open the Telegram bot</span></li>
+        <li><i></i><span data-uk>Поділитися контактом</span><span data-en>Share the contact</span></li>
+        <li class="gone"><i></i><span data-uk>Прочитати шість цифр і набрати їх у застосунку</span><span data-en>Read six digits and type them into the app</span></li>
+      </ol>
+      <img src="shots/case-vyrii-login.webp" width="860" height="1120" alt="Екран входу Vyrii з кнопкою Telegram і можливістю продовжити без входу" data-alt-uk="Екран входу Vyrii з кнопкою Telegram і можливістю продовжити без входу" data-alt-en="Vyrii sign-in screen with a Telegram button and an option to continue as a guest" loading="lazy" decoding="async">
+    </div>
+    <dl class="why"><div><dt><span data-uk>Було</span><span data-en>Before</span></dt><dd><span data-uk>Щоб увійти, треба було пройти чотири кроки. Останній перевіряв те, що Telegram уже підтвердив.</span><span data-en>Signing in took four steps. The last one checked what Telegram had already confirmed.</span></dd></div><div><dt><span data-uk>Вибрав</span><span data-en>Chose</span></dt><dd><span data-uk>Бот сам завершує вхід, щойно отримає контакт із тим самим номером. Код лишився запасним шляхом.</span><span data-en>The bot completes the sign-in once it gets a contact with the same number. The code stays as a fallback.</span></dd></div><div><dt><span data-uk>Відкинув</span><span data-en>Rejected</span></dt><dd><span data-uk>Готовий віджет Telegram: у мобільному застосунку він тягне за собою вебвікно.</span><span data-en>The ready-made Telegram widget: in a mobile app it brings a web view along.</span></dd></div></dl>
+    <p class="lesson"><span data-uk>Перший живий вхід показав помилку: бот писав «готово», а застосунок відповідав «час вийшов». Наступного дня я розділив ці строки: посилання живе 10 хвилин, підтверджений вхід чекає 30.</span><span data-en>The first live sign-in exposed a bug: the bot said “done” while the app said “time is up”. The next day I split the two limits: the link lives for 10 minutes, a confirmed sign-in waits for 30.</span></p>
+  </article>
+</section>
+
+<section class="sec" id="system">
+  <h2><span data-uk>Одна система: 22 кольори, три стилі, дві теми</span><span data-en>One system: 22 colours, three styles, two themes</span></h2>
+  <p class="lede"><span data-uk>Токени однакові у Figma й у коді. Перемкніть стиль, і компоненти нижче перефарбуються.</span><span data-en>The tokens are the same in Figma and in code. Switch the style and the components below repaint.</span></p>
+  <div class="kit-bar">
+    <div class="pick" role="group" aria-label="Стиль / Style"><button type="button" data-set="style" value="classic" aria-pressed="true"><span data-uk>Біла</span><span data-en>White</span></button><button type="button" data-set="style" value="latte" aria-pressed="false"><span data-uk>Лате</span><span data-en>Latte</span></button><button type="button" data-set="style" value="emerald" aria-pressed="false"><span data-uk>Смарагд</span><span data-en>Emerald</span></button></div>
+    <div class="pick" role="group" aria-label="Тема / Theme"><button type="button" data-set="mode" value="light" aria-pressed="true"><span data-uk>Світла</span><span data-en>Light</span></button><button type="button" data-set="mode" value="dark" aria-pressed="false"><span data-uk>Темна</span><span data-en>Dark</span></button></div>
+  </div>
+  <div class="kit" id="kit" data-style="classic" data-mode="light">
+    <div class="sw" aria-hidden="true"><i style="background:var(--k-bg)"></i><i style="background:var(--k-card)"></i><i style="background:var(--k-text)"></i><i style="background:var(--k-muted)"></i><i style="background:var(--k-border)"></i><i style="background:var(--k-accent)"></i><i style="background:var(--k-on-accent)"></i><i style="background:var(--k-accent-soft)"></i><i style="background:var(--k-danger)"></i><i style="background:var(--k-danger-soft)"></i><i style="background:var(--k-warning)"></i><i style="background:var(--k-warning-soft)"></i><i style="background:var(--k-info)"></i><i style="background:var(--k-info-soft)"></i><i style="background:var(--k-auto)"></i><i style="background:var(--k-auto-soft)"></i><i style="background:var(--k-barber)"></i><i style="background:var(--k-barber-soft)"></i><i style="background:var(--k-beauty)"></i><i style="background:var(--k-beauty-soft)"></i><i style="background:var(--k-sport)"></i><i style="background:var(--k-sport-soft)"></i></div>
+    <div class="kit-grid">
+      <div class="type">
+        <b style="font-size:40px;font-weight:800"><span data-uk>Записуйся поруч</span><span data-en>Book nearby</span></b>
+        <b style="font-size:26px;font-weight:800"><span data-uk>Зовсім поруч</span><span data-en>Just around the corner</span></b>
+        <b style="font-size:18px"><span data-uk>Мої записи</span><span data-en>My bookings</span></b>
+        <b style="font-size:16px;font-weight:400;letter-spacing:0"><span data-uk>Сьогодні вільно з 14:30</span><span data-en>Free today from 14:30</span></b>
+      </div>
+      <div>
+        <div class="row"><span class="k-btn"><span data-uk>Записатися</span><span data-en>Book</span></span><span class="k-btn two"><span data-uk>Перенести</span><span data-en>Move</span></span><span class="k-btn three"><span data-uk>Скасувати</span><span data-en>Cancel</span></span></div>
+        <div class="row"><span class="tag t-wait"><span data-uk>Очікує підтвердження</span><span data-en>Awaiting confirmation</span></span><span class="tag t-ok"><span data-uk>Підтверджено</span><span data-en>Confirmed</span></span><span class="tag t-no"><span data-uk>Відхилено</span><span data-en>Declined</span></span><span class="tag t-done"><span data-uk>Виконано</span><span data-en>Completed</span></span></div>
+        <div class="k-card"><i aria-hidden="true">💈</i><div><b><span data-uk>Барбершоп</span><span data-en>Barbershop</span></b><span><span data-uk>Сьогодні 16:45 · від 350 ₴</span><span data-en>Today 16:45 · from 350 ₴</span></span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec now">
+  <h2><span data-uk>Що я ще хочу виправити</span><span data-en>What I still want to fix</span></h2>
+  <ul>
+    <li><b><span data-uk>Бліді статуси на світлій темі</span><span data-en>Pale statuses in the light theme</span></b><span><span data-uk>Жовтий напис «Очікує підтвердження» має контраст 1,8 до 1, а потрібно щонайменше 4,5. На темній темі все гаразд.</span><span data-en>The yellow “Awaiting confirmation” label has a contrast of 1.8 to 1, while at least 4.5 is needed. The dark theme is fine.</span></span></li>
+    <li><b><span data-uk>Онлайн-запис є ще не всюди</span><span data-en>Online booking is not everywhere yet</span></b><span><span data-uk>Його вмикають для кожного закладу окремо. Більшість поки працює як каталог: ціни, графік, контакти.</span><span data-en>It is switched on venue by venue. Most of them work as a catalogue for now: prices, hours, contacts.</span></span></li>
+    <li><b><span data-uk>Тест із людьми</span><span data-en>Testing with people</span></b><span><span data-uk>Далі хочу подивитися, як п’ятеро людей записуються без моїх підказок, і переробити місця, де вони застрягнуть.</span><span data-en>Next I want to watch five people book without my help and rework the places where they get stuck.</span></span></li>
+  </ul>
+</section>
+
+<section class="next">
+  <h2><span data-uk>Далі: квіткова крамниця в Telegram</span><span data-en>Next: a flower shop inside Telegram</span></h2>
+  <div class="acts">
+    <a class="btn solid" href="index.html#flowers"><span data-uk>Дивитися «Між нами»</span><span data-en>See Mizh Namy</span></a>
+    <a class="btn" href="https://t.me/whxrxmysxxl" target="_blank" rel="noopener"><span data-uk>Написати мені</span><span data-en>Message me</span></a>
+  </div>
+</section>
+</main>
+</body>
+</html>
