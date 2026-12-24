@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="uk" data-theme="dark" data-title-uk="Роман Сарваді - Full-stack розробник" data-title-en="Roman Sarvadi - Full-stack developer">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Роман Сарваді - Full-stack розробник</title>
+<meta name="description" content="TypeScript, React Native, PHP і Laravel. Два власні продукти у продакшені: як вони влаштовані, що перевіряють тести і як я працюю.">
+<meta property="og:title" content="Роман Сарваді - Full-stack розробник">
+<meta property="og:description" content="TypeScript, React Native, PHP і Laravel. Два власні продукти у продакшені: як вони влаштовані, що перевіряють тести і як я працюю.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://whxrxmysxxl.github.io/developer.html">
+<meta property="og:image" content="https://whxrxmysxxl.github.io/shots/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0a0b'/%3E%3Crect x='9.5' y='9.5' width='13' height='13' fill='none' stroke='%230d99ff' stroke-width='1.5'/%3E%3Cg fill='%23fff' stroke='%230d99ff'%3E%3Crect x='7' y='7' width='5' height='5'/%3E%3Crect x='20' y='7' width='5' height='5'/%3E%3Crect x='7' y='20' width='5' height='5'/%3E%3Crect x='20' y='20' width='5' height='5'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Onest:wght@400;500;600&family=Unbounded:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="case.css">
+<link rel="stylesheet" href="developer.css">
+<script src="case.js" defer></script>
+<script src="developer.js" defer></script>
+<script>
+(function () {
+  var d = document.documentElement;
+  try {
+    var l = new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang'), t = localStorage.getItem('theme');
+    if (l === 'en' || l === 'uk') d.lang = l;
+    if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+<a class="skip" href="#top"><span data-uk>До змісту</span><span data-en>Skip to content</span></a>
+<header class="nav">
+  <a class="brand" href="index.html" style="gap:9px">
+    <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="4.5" y="4.5" width="11" height="11" fill="none" stroke="#0d99ff"/><g fill="#fff" stroke="#0d99ff"><rect x="2.5" y="2.5" width="4" height="4"/><rect x="13.5" y="2.5" width="4" height="4"/><rect x="2.5" y="13.5" width="4" height="4"/><rect x="13.5" y="13.5" width="4" height="4"/></g></svg><span data-uk>Роман Сарваді</span><span data-en>Roman Sarvadi</span></a>
+  <a href="index.html#links"><span data-uk>Усі роботи</span><span data-en>All work</span></a>
+  <a href="#me"><span data-uk>Про мене</span><span data-en>About</span></a>
+  <a href="#roles"><span data-uk>Ролі</span><span data-en>Roles</span></a>
+  <a href="#vyrii">Vyrii</a>
+  <a href="#flowers"><span data-uk>Між нами</span><span data-en>Mizh Namy</span></a>
+  <a href="#stack"><span data-uk>Стек</span><span data-en>Stack</span></a>
+  <button id="lang" type="button">EN</button>
+  <button id="theme" type="button"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.75a6.25 6.25 0 0 1 0 12.5z" fill="currentColor"/></svg></button>
+</header>
+
+<main class="wrap" id="top">
+<section class="cover">
+  <div class="cover-copy">
+    <h1><span data-uk>Пишу код і доводжу його до людей</span><span data-en>I write code and get it to real people</span></h1>
+    <p class="cover-lead"><span data-uk>Full-stack розробник: TypeScript, React Native, PHP і Laravel. Із січня 2026 працюю на бекенді в Onix Systems. Два власні продукти вже у продакшені.</span><span data-en>Full-stack developer: TypeScript, React Native, PHP and Laravel. Backend at Onix Systems since January 2026. Two products of my own are in production.</span></p>
+    <div class="acts">
+      <a class="btn solid" href="cv/Roman-Sarvadi-Full-Stack-Developer.pdf" target="_blank" rel="noopener"><span data-uk>Резюме, PDF</span><span data-en>CV, PDF</span></a>
+      <a class="btn" href="https://t.me/whxrxmysxxl" target="_blank" rel="noopener"><span data-uk>Написати в Telegram</span><span data-en>Message on Telegram</span></a>
+    </div>
+  </div>
+  <div class="race" id="race" data-state="done" data-winner="a">
+    <p class="race-title"><span data-uk>Двоє записуються на 14:30 в ту саму секунду</span><span data-en>Two people book 14:30 in the same second</span></p>
+    <div class="lanes">
+      <div class="lane" data-lane="a"><b><span data-uk>Олена</span><span data-en>Olena</span></b><code>POST /bookings</code><i class="wire"><i></i></i><span class="res"><span class="ok"><code>201</code> <span data-uk>Записано на 14:30</span><span data-en>Booked for 14:30</span></span><span class="no"><code>409</code> <span data-uk>Час уже зайнятий</span><span data-en>Time already taken</span></span></span></div>
+      <div class="lane" data-lane="b"><b><span data-uk>Максим</span><span data-en>Maksym</span></b><code>POST /bookings</code><i class="wire"><i></i></i><span class="res"><span class="ok"><code>201</code> <span data-uk>Записано на 14:30</span><span data-en>Booked for 14:30</span></span><span class="no"><code>409</code> <span data-uk>Час уже зайнятий</span><span data-en>Time already taken</span></span></span></div>
+      <div class="db">PostgreSQL</div>
+    </div>
+    <button class="btn" id="run" type="button"><span data-uk>Записати ще раз</span><span data-en>Book again</span></button>
+    <p class="race-note"><span data-uk>Анімація в браузері. У Vyrii це правило справді тримає база.</span><span data-en>A browser animation. In Vyrii the database really enforces this rule.</span></p>
+    <p class="skip" id="say" role="status"></p>
+  </div>
+</section>
+
+<dl class="facts">
+  <div><dt><span data-uk>Комерційний досвід</span><span data-en>Commercial experience</span></dt><dd><span data-uk>Onix Systems, із січня 2026</span><span data-en>Onix Systems, since January 2026</span></dd></div>
+  <div><dt><span data-uk>Власні продукти</span><span data-en>Own products</span></dt><dd><span data-uk>Vyrii в App Store, «Між нами» у продакшені</span><span data-en>Vyrii on the App Store, Mizh Namy in production</span></dd></div>
+  <div><dt><span data-uk>Шукаю</span><span data-en>Looking for</span></dt><dd><span data-uk>Повна зайнятість, віддалено</span><span data-en>Full-time, remote</span></dd></div>
+  <div><dt><span data-uk>Англійська</span><span data-en>English</span></dt><dd>C1</dd></div>
+  <div><dt><span data-uk>Де я</span><span data-en>Location</span></dt><dd><span data-uk>Кропивницький, київський час</span><span data-en>Kropyvnytskyi, Ukraine, Kyiv time</span></dd></div>
+  <div><dt><span data-uk>Оформлення</span><span data-en>Contract</span></dt><dd><span data-uk>Є ФОП</span><span data-en>Registered sole proprietor (FOP)</span></dd></div>
+  <div><dt><span data-uk>Дизайн</span><span data-en>Design</span></dt><dd><span data-uk>П’ять місяців UI/UX в Onix</span><span data-en>Five months of UI/UX at Onix</span></dd></div>
+  <div><dt><span data-uk>Навчання</span><span data-en>Studies</span></dt><dd><span data-uk>Комп’ютерні науки, ЦНТУ, 2024-2028</span><span data-en>Computer Science, CNTU, 2024-2028</span></dd></div>
+</dl>
+
+<section class="sec me" id="me">
+  <div class="face"><img src="shots/roman-portrait-noir.webp" width="1086" height="1448" alt="Роман Сарваді" data-alt-uk="Роман Сарваді" data-alt-en="Roman Sarvadi" loading="lazy" decoding="async"></div>
+  <div>
+    <h2><span data-uk>Беру задачу цілком, від екрана до сервера</span><span data-en>I take a task all the way, from the screen to the server</span></h2>
+    <p class="lede"><span data-uk>Я Роман. В Onix Systems пишу бекенд на PHP, а п’ять місяців ще й проєктував інтерфейси в тій самій команді. Паралельно веду власні продукти, тож бачу, що стається з кодом після релізу.</span><span data-en>I’m Roman. At Onix Systems I write PHP backend, and for five months I also designed interfaces in the same team. Alongside that I run my own products, so I see what happens to code after release.</span></p>
+    <dl class="habits">
+      <div><dt><span data-uk>Спочатку міряю</span><span data-en>I measure first</span></dt><dd><span data-uk>Перед тим як лагодити, дивлюся в базі чи логах, як часто проблема справді трапляється.</span><span data-en>Before fixing something I check the database or the logs for how often it really happens.</span></dd></div>
+      <div><dt><span data-uk>Рішення записую</span><span data-en>I write decisions down</span></dt><dd><span data-uk>Що вибрав, чому і що відкинув. Через пів року не треба згадувати.</span><span data-en>What I chose, why, and what I rejected. Nobody has to remember it six months later.</span></dd></div>
+      <div><dt><span data-uk>Помилку називаю сам</span><span data-en>I name my own mistakes</span></dt><dd><span data-uk>Якщо зламав, кажу прямо й показую, що саме.</span><span data-en>If I break something, I say so and show what exactly.</span></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec" id="roles">
+  <h2><span data-uk>Які ролі мені підходять</span><span data-en>Roles I fit</span></h2>
+  <ul class="roles">
+    <li><h3>Full-stack, TypeScript</h3><p><span data-uk>API Vyrii на Node.js, адмінка на React, PostgreSQL, тести й CI.</span><span data-en>The Vyrii API on Node.js, a React admin, PostgreSQL, tests and CI.</span></p><a href="#vyrii"><span data-uk>Як влаштовано</span><span data-en>How it works</span></a></li>
+    <li><h3>React Native, Expo</h3><p><span data-uk>Vyrii для iOS, Android і вебу з однієї кодової бази. В Onix React Native із червня 2026.</span><span data-en>Vyrii for iOS, Android and web from one codebase. React Native at Onix since June 2026.</span></p><a href="https://apps.apple.com/ua/app/id6812688283" target="_blank" rel="noopener">App Store</a></li>
+    <li><h3><span data-uk>Бекенд, PHP і Laravel</span><span data-en>Backend, PHP and Laravel</span></h3><p><span data-uk>Комерційна розробка в Onix із січня 2026. Платформа «Між нами» з оплатою, складом і ботами.</span><span data-en>Commercial work at Onix since January 2026. The Mizh Namy platform with payments, stock and bots.</span></p><a href="#flowers"><span data-uk>Про оплату й склад</span><span data-en>Payments and stock</span></a></li>
+    <li><h3><span data-uk>Дизайн і код разом</span><span data-en>Design and code together</span></h3><p><span data-uk>Проєктую у Figma й сам реалізую. Дизайн Vyrii теж мій.</span><span data-en>I design in Figma and build it myself. The Vyrii design is mine too.</span></p><a href="vyrii.html"><span data-uk>Кейс про дизайн</span><span data-en>Design case study</span></a></li>
+    <li><h3><span data-uk>Розробка з AI</span><span data-en>Building with AI</span></h3><p><span data-uk>Claude Code щодня, Codex поруч, код перевіряю сам. Окремо зібрав пошук по документах на локальній моделі.</span><span data-en>Claude Code every day, Codex alongside, and I review the code. I also built document search on a local model.</span></p><a href="#stack"><span data-uk>Де й що</span><span data-en>Where and what</span></a></li>
+  </ul>
+</section>
+
+<section class="sec" id="path">
+  <h2><span data-uk>2026: робота в команді й власні релізи</span><span data-en>2026: team work and my own releases</span></h2>
+  <ol class="path four"><li><time><span data-uk>Січень</span><span data-en>January</span></time><span data-uk>Onix Systems: комерційний бекенд на PHP</span><span data-en>Onix Systems: commercial PHP backend</span></li><li><time><span data-uk>Червень</span><span data-en>June</span></time><span data-uk>Там само React Native, а до жовтня ще й дизайн</span><span data-en>React Native there too, plus design until October</span></li><li><time><span data-uk>Вересень</span><span data-en>September</span></time><span data-uk>Vyrii вийшов в App Store</span><span data-en>Vyrii came out on the App Store</span></li><li><time><span data-uk>Грудень</span><span data-en>December</span></time><span data-uk>Brova 1.0.0 для Mac, вільне завантаження</span><span data-en>Brova 1.0.0 for Mac, free to download</span></li></ol>
+</section>
+
+<section class="sec" id="vyrii">
+  <div class="intro">
+  <div>
+  <h2><span data-uk>Vyrii: один API для застосунку, вебу й адмінки</span><span data-en>Vyrii: one API for the app, the web and the admin</span></h2>
+  <p class="lede"><span data-uk>Застосунок, де знаходять заклад у місті й записуються на час. У каталозі 133 заклади. Дизайн, код і сервер мої.</span><span data-en>An app for finding a city venue and booking a time. 133 venues in the catalogue. Design, code and server are mine.</span></p>
+  </div>
+  <div class="peek"><img src="shots/07-cat-barber.webp" width="860" height="1864" alt="Vyrii: каталог барбершопів" data-alt-uk="Vyrii: каталог барбершопів" data-alt-en="Vyrii: barbershop catalogue" loading="lazy" decoding="async"><img src="shots/42-biz-bookings.webp" width="860" height="1864" alt="Vyrii: записи в кабінеті бізнесу" data-alt-uk="Vyrii: записи в кабінеті бізнесу" data-alt-en="Vyrii: bookings in the business dashboard" loading="lazy" decoding="async"></div>
+  </div>
+  <div class="arch">
+    <ul><li><b>iOS, Android, <span data-uk>веб</span><span data-en>web</span></b><span>Expo, React Native, TypeScript. <span data-uk>Одна кодова база</span><span data-en>One codebase</span></span></li><li><b><span data-uk>Адмінка</span><span data-en>Admin panel</span></b><span>React, Vite</span></li></ul>
+    <ul><li class="core"><b>API</b><span>Node.js, Express, TypeScript, Zod</span><span><span data-uk>За Caddy, у Docker на власному Linux-сервері</span><span data-en>Behind Caddy, in Docker on my own Linux server</span></span></li></ul>
+    <ul><li><b>PostgreSQL</b><span><span data-uk>Дані й правила, які не можна обійти</span><span data-en>Data and the rules nobody can bypass</span></span></li><li><b>Redis</b><span><span data-uk>Обмеження частоти запитів</span><span data-en>Request rate limits</span></span></li><li><b>Telegram, Expo Push</b><span><span data-uk>Вхід і сповіщення</span><span data-en>Sign-in and notifications</span></span></li></ul>
+  </div>
+
+  <article class="choice">
+    <h3><span data-uk>Подвійний запис зупиняє база, а не код</span><span data-en>The database stops double bookings, not the code</span></h3>
+    <div class="split">
+      <div>
+        <p><span data-uk>Перевірка «час вільний?» у коді не рятує: два запити встигають побачити вільний час одночасно. Тому заборона стоїть у PostgreSQL. Вона враховує і перерву майстра після послуги.</span><span data-en>Checking “is it free?” in code is not enough: two requests can both see a free slot. So the ban lives in PostgreSQL. It also covers the break after each service.</span></p>
+        <p><span data-uk>Другий запит отримує 409, а не чужий час.</span><span data-en>The second request gets a 409 instead of someone else’s time.</span></p>
+      </div>
+      <pre tabindex="0" aria-label="SQL"><code>alter table bookings
+  add constraint bookings_no_active_overlap
+  exclude using gist (
+    staff_id with =,
+    tstzrange(starts_at, occupied_until, '[)') with &amp;&amp;
+  ) where (status in ('pending', 'confirmed'));</code></pre>
+    </div>
+  </article>
+
+  <article class="choice">
+    <h3><span data-uk>Сповіщення прилетіло на телефон, з якого вже вийшли</span><span data-en>A push reached a phone that was already signed out</span></h3>
+    <dl class="why">
+      <div><dt><span data-uk>Знайшов</span><span data-en>Found</span></dt><dd><span data-uk>На живому тесті. Запис створив на Android, а сповіщення прийшло на iPhone, де я вийшов із акаунта напередодні.</span><span data-en>During a live test. I booked on Android, and the push arrived on an iPhone I had signed out of the day before.</span></dd></div>
+      <div><dt><span data-uk>Причина</span><span data-en>Cause</span></dt><dd><span data-uk>Вихід відкликав токен входу, але телефон лишався прив’язаним до людини.</span><span data-en>Signing out revoked the login token but left the phone linked to the person.</span></dd></div>
+      <div><dt><span data-uk>Виправив</span><span data-en>Fixed</span></dt><dd><span data-uk>Вихід відв’язує саме цей пристрій і перевіряє, що він твій. Інші телефони далі отримують сповіщення. Це закріплено тестом.</span><span data-en>Sign-out now unlinks that one device and checks that it is yours. Other phones keep getting pushes. A test covers it.</span></dd></div>
+    </dl>
+  </article>
+
+  <article class="choice">
+    <h3><span data-uk>Що перевіряє GitLab CI</span><span data-en>What GitLab CI checks</span></h3>
+    <dl class="checks">
+      <div><dt><span data-uk>Типи</span><span data-en>Types</span></dt><dd><span data-uk>TypeScript в API та застосунку</span><span data-en>TypeScript in the API and the app</span></dd></div>
+      <div><dt><span data-uk>Понад 300 тестів API</span><span data-en>300+ API tests</span></dt><dd><span data-uk>Частина йде проти справжнього PostgreSQL: одночасні запити, оплата, права доступу</span><span data-en>Some run against a real PostgreSQL: parallel requests, payments, access rights</span></dd></div>
+      <div><dt><span data-uk>Залежності</span><span data-en>Dependencies</span></dt><dd><span data-uk>Нова серйозна вразливість зупиняє збірку. Виняток має причину й дату перегляду</span><span data-en>A new serious vulnerability stops the build. An exception needs a reason and a review date</span></dd></div>
+      <div><dt><span data-uk>Збірка</span><span data-en>Build</span></dt><dd><span data-uk>API та вебверсія. На сервер викладаю сам, окремою командою</span><span data-en>The API and the web version. I deploy myself with a separate command</span></dd></div>
+    </dl>
+    <div class="acts"><a class="btn" href="https://app.vyrii.com.ua/" target="_blank" rel="noopener"><span data-uk>Відкрити Vyrii</span><span data-en>Open Vyrii</span></a><a class="btn" href="https://apps.apple.com/ua/app/id6812688283" target="_blank" rel="noopener">App Store</a><a class="btn" href="vyrii.html"><span data-uk>Кейс про дизайн</span><span data-en>Design case study</span></a></div>
+  </article>
+</section>
+
+<section class="sec" id="flowers">
+  <div class="intro">
+  <div>
+  <h2><span data-uk>«Між нами»: гроші прийшли, коли резерв уже зняли</span><span data-en>Mizh Namy: the money came after the stock was released</span></h2>
+  <p class="lede"><span data-uk>Сайт, Telegram Mini App, два боти й кабінет для квіткової крамниці. PHP 8.4, Laravel, PostgreSQL, Redis, оплата LiqPay. Найцікавіше тут стається, коли людина платить із запізненням.</span><span data-en>A website, a Telegram Mini App, two bots and a dashboard for a flower shop. PHP 8.4, Laravel, PostgreSQL, Redis, LiqPay payments. The interesting part is what happens when someone pays late.</span></p>
+  </div>
+  <div class="peek"><img src="shots/flowers-home.jpg" width="590" height="1280" alt="«Між нами»: головна в Telegram" data-alt-uk="«Між нами»: головна в Telegram" data-alt-en="Mizh Namy: home screen in Telegram" loading="lazy" decoding="async"><img src="shots/flowers-catalogue.jpg" width="590" height="1280" alt="«Між нами»: каталог букетів" data-alt-uk="«Між нами»: каталог букетів" data-alt-en="Mizh Namy: bouquet catalogue" loading="lazy" decoding="async"></div>
+  </div>
+  <ol class="path four"><li><time>0 <span data-uk>хв</span><span data-en>min</span></time><span data-uk>Замовлення створено, квіти в резерві</span><span data-en>Order placed, flowers reserved</span></li><li><time>5 <span data-uk>хв</span><span data-en>min</span></time><span data-uk>Бот один раз нагадує про оплату</span><span data-en>The bot reminds about payment once</span></li><li><time>20 <span data-uk>хв</span><span data-en>min</span></time><span data-uk>Резерв знято, квіти й депозит повернуто</span><span data-en>Reservation released, stock and deposit returned</span></li><li><time><span data-uk>Пізніше</span><span data-en>Later</span></time><span data-uk>Оплата все ж пройшла: склад списується знову</span><span data-en>The payment lands anyway: stock is taken back</span></li></ol>
+  <div class="split plain">
+    <p><span data-uk>Повернення на склад і повторне списання йдуть під блокуванням рядка в базі, тож повторний запуск нічого не рахує двічі. Підпис LiqPay перевіряється до будь-яких змін.</span><span data-en>Returning stock and taking it back both hold a row lock, so running them twice never counts anything twice. The LiqPay signature is checked before anything changes.</span></p>
+    <p><span data-uk>Нагадування, повернення на склад, пізня оплата й чужий підпис мають свої тести. Усього в проєкті понад 100 тестів PHPUnit.</span><span data-en>The reminder, the stock return, the late payment and a forged signature each have a test. The project has over 100 PHPUnit tests in total.</span></p>
+  </div>
+  <div class="acts"><a class="btn" href="https://mizhnamykvity.cliqo.com.ua" target="_blank" rel="noopener"><span data-uk>Сайт крамниці</span><span data-en>Shop website</span></a><a class="btn" href="https://t.me/mizhnamukvitu_bot" target="_blank" rel="noopener"><span data-uk>Бот у Telegram</span><span data-en>Telegram bot</span></a></div>
+</section>
+
+<section class="sec" id="more">
+  <h2><span data-uk>Ще роблю застосунки для Mac та iPhone</span><span data-en>I also make Mac and iPhone apps</span></h2>
+  <p class="lede"><span data-uk>Код на Swift тут пишуть AI-агенти. Продукт, технічні рішення й перевірка на своїх пристроях мої.</span><span data-en>AI agents write the Swift code here. The product, the technical decisions and testing on my own devices are mine.</span></p>
+  <div class="extra">
+    <article>
+      <div class="stage"><img src="shots/brova-today.webp" width="1320" height="472" alt="Brova: день, годинники й батарея" data-alt-uk="Brova: день, годинники й батарея" data-alt-en="Brova: the day, clocks and battery" loading="lazy" decoding="async"></div>
+      <h3>Brova</h3>
+      <p><span data-uk>Живий острівець навколо камери MacBook: музика з текстом пісні, фокус-таймер, задачі й полиця файлів. Версія 1.0.0, понад 100 автотестів.</span><span data-en>A live island around the MacBook camera: music with lyrics, a focus timer, tasks and a file shelf. Version 1.0.0, 100+ automated tests.</span></p>
+      <a href="https://brova-app.pages.dev/" target="_blank" rel="noopener"><span data-uk>Сайт Brova</span><span data-en>Brova website</span></a>
+    </article>
+    <article>
+      <div class="stage phones"><img src="shots/garage-home.webp" width="860" height="1870" alt="Garage: головний екран" data-alt-uk="Garage: головний екран" data-alt-en="Garage: home screen" loading="lazy" decoding="async"><img src="shots/garage-service.webp" width="860" height="1870" alt="Garage: обслуговування й терміни" data-alt-uk="Garage: обслуговування й терміни" data-alt-en="Garage: maintenance and due dates" loading="lazy" decoding="async"></div>
+      <h3>Garage</h3>
+      <p><span data-uk>Прототип для власника авто: терміни обслуговування, чеки, поїздки й віджети CarPlay. В App Store ще немає, понад 100 автотестів.</span><span data-en>A prototype for car owners: service dates, receipts, trips and CarPlay widgets. Not on the App Store yet, 100+ automated tests.</span></p>
+      <a href="index.html#links"><span data-uk>Усі роботи</span><span data-en>All work</span></a>
+    </article>
+  </div>
+</section>
+
+<section class="sec now" id="stack">
+  <h2><span data-uk>Де я з чим працював</span><span data-en>What I used and where</span></h2>
+  <ul>
+    <li><b><span data-uk>На роботі, Onix Systems</span><span data-en>At work, Onix Systems</span></b><span>PHP, Laravel, Hyperf, Swoole, PostgreSQL, Docker, REST API, PHPUnit, React Native. <span data-uk>Деталі проєктів під NDA.</span><span data-en>Project details are under NDA.</span></span></li>
+    <li><b><span data-uk>У своїх продуктах</span><span data-en>In my own products</span></b><span>TypeScript, Node.js, Express, React, React Native, Expo, PHP, Laravel, PostgreSQL, Redis, Docker, Linux, Caddy, Nginx, GitLab CI, Figma</span></li>
+    <li><b><span data-uk>Навчальний проєкт</span><span data-en>Learning project</span></b><span><span data-uk>Пошук по документах із мовною моделлю: Node.js, pgvector, Ollama</span><span data-en>Document search with a language model: Node.js, pgvector, Ollama</span></span></li>
+    <li><b><span data-uk>AI у роботі</span><span data-en>AI at work</span></b><span><span data-uk>Щодня працюю з Claude Code. Задачу й рішення беру на себе, зміни читаю, тести запускаю. Складні рішення записую з причинами: у Vyrii їх уже 76.</span><span data-en>I work with Claude Code every day. The task and the decisions are mine: I read the changes and run the tests. Hard decisions go into a log with reasons: Vyrii already has 76.</span></span></li>
+  </ul>
+</section>
+
+<section class="next">
+  <div>
+    <h2><span data-uk>Шукаєте розробника?</span><span data-en>Looking for a developer?</span></h2>
+    <p><span data-uk>Відповідаю протягом дня. Найшвидше в Telegram.</span><span data-en>I reply within a day. Telegram is the fastest.</span></p>
+  </div>
+  <div class="acts">
+    <a class="btn solid" href="cv/Roman-Sarvadi-Full-Stack-Developer.pdf" target="_blank" rel="noopener"><span data-uk>Резюме, PDF</span><span data-en>CV, PDF</span></a>
+    <a class="btn" href="https://t.me/whxrxmysxxl" target="_blank" rel="noopener">Telegram</a>
+    <a class="btn" href="mailto:roman.sarvadi@gmail.com"><span data-uk>Пошта</span><span data-en>Email</span></a>
+    <a class="btn" href="https://www.linkedin.com/in/roma-sarvadi-a84362216" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</section>
+</main>
+</body>
+</html>

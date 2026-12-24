@@ -3,10 +3,6 @@
   var langButton = document.getElementById('lang');
   var themeButton = document.getElementById('theme');
   var kit = document.getElementById('kit');
-  var titles = {
-    uk: 'Vyrii, кейс - Роман Сарваді',
-    en: 'Vyrii case study - Roman Sarvadi'
-  };
 
   function remember(key, value) {
     try { localStorage.setItem(key, value); } catch (error) {}
@@ -14,7 +10,7 @@
 
   function setLang(lang) {
     root.lang = lang;
-    document.title = titles[lang];
+    document.title = lang === 'uk' ? root.dataset.titleUk : root.dataset.titleEn;
     langButton.textContent = lang === 'uk' ? 'EN' : 'UA';
     langButton.setAttribute('aria-label', lang === 'uk' ? 'Switch to English' : 'Перемкнути на українську');
     document.querySelectorAll('[data-alt-en]').forEach(function (image) {
