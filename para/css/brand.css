@@ -1,0 +1,65 @@
+.back{margin-left:auto}
+main section:not(.flip){padding:clamp(90px,10vw,170px) var(--edge)}
+main h2{font-size:clamp(38px,6vw,100px);max-width:12em}
+.intro{min-height:100svh;display:grid;grid-template-columns:min(42vw,68svh) 1fr;align-items:end;gap:clamp(30px,6vw,110px)}
+main section.intro{padding-top:120px;padding-bottom:clamp(40px,8svh,80px)}
+.intro .hero-logo{position:static}
+.intro .hero-logo svg{max-height:none}
+.intro h1{font-size:clamp(56px,8.6vw,150px)}
+.intro p{max-width:27em;margin-top:26px;font-size:clamp(18px,1.6vw,24px);font-weight:600;line-height:1.4}
+.flip{height:340svh}
+.flip-stage{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4vw;padding:0 var(--edge);overflow:clip}
+.flip-mark{width:100%;max-height:92svh;color:var(--pop)}
+.steam-lines path{stroke-dasharray:1}
+.flip-copy{--show:0;opacity:var(--show);translate:0 calc((1 - var(--show))*40px)}
+.flip-copy h2{font-size:clamp(38px,5.2vw,88px)}
+.flip-copy p{margin-top:24px;max-width:24em;font-size:clamp(18px,1.5vw,22px);line-height:1.45}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);margin:56px calc(var(--edge)*-1) 0}
+.tiles figure{margin:0;position:relative;overflow:clip}
+.tiles svg{width:100%;transition:transform 1.2s var(--out)}
+.tiles figure:hover svg{transform:scale(1.18) rotate(8deg)}
+.tiles figcaption{padding:16px 22px 22px;font:400 22px/1 var(--display);position:relative;background:inherit}
+.sizes-row{display:flex;flex-wrap:wrap;align-items:end;gap:clamp(28px,6vw,100px);margin:60px 0;color:var(--pop)}
+.downloads{display:flex;flex-wrap:wrap;gap:18px}
+.swatches{display:flex;height:min(56svh,540px);margin:56px calc(var(--edge)*-1) 0}
+.swatches button{flex:1 1 0;min-width:0;background:var(--c);color:var(--t);display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:22px 18px;text-align:left;position:relative;overflow:clip;transition:flex-grow .6s var(--out)}
+.swatches button:hover,.swatches button:focus-visible{flex-grow:3}
+.swatches button:focus-visible{outline-offset:-8px;outline-color:var(--t)}
+.swatches img{position:absolute;top:22px;left:18px;width:clamp(80px,8vw,130px);max-width:none;transition:width .6s var(--out),rotate .8s var(--out)}
+.swatches button:hover img,.swatches button:focus-visible img{width:260px;rotate:120deg}
+.swatches b{font:400 20px/1.1 var(--display)}
+.swatches span{margin-top:6px;font-weight:600}
+.type-big{font:400 clamp(58px,13.2vw,250px)/.9 var(--display);letter-spacing:-.02em;margin-bottom:60px}
+.type-row{display:grid;grid-template-columns:1fr 1fr;gap:40px clamp(30px,6vw,100px)}
+.colors h2{max-width:none}
+main section.colors{padding-top:20px;padding-bottom:0}
+.type h2{font-size:clamp(30px,3.6vw,58px)}
+.type .body-face{font-family:Murecho,sans-serif;font-weight:700}
+.type-row p{margin-top:16px;max-width:30em;overflow-wrap:anywhere;font-size:20px}
+main section.wear{padding-inline:0;padding-bottom:0}
+.wear h2{padding:0 var(--edge);margin-bottom:50px}
+.wear img{width:100%}
+.poster-row{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,40px);margin-top:56px}
+.poster{margin:0;aspect-ratio:5/7;container-type:inline-size;position:relative;overflow:clip;padding:7%;display:flex;flex-direction:column;transition:rotate .5s var(--out),translate .5s var(--out);box-shadow:0 20px 44px rgb(61 7 19/.28)}
+.poster:hover{rotate:-1.6deg;translate:0 -10px}
+.poster p{font:400 13.2cqw/.98 var(--display);position:relative;z-index:1}
+.poster>span{width:34cqw;margin-top:auto;position:relative}
+.p1{background:#bfe3f2;color:#0f2d45}.p1 svg{margin:auto 0;width:100%}.p1>span{margin-top:0}
+.p2{background:#db2b1b;color:#ffc9d8}.p2 img{position:absolute;width:124cqw;max-width:none;left:35cqw;top:46cqw}.p2>span{width:27cqw}
+.p3{background:#2b1038;color:#d6c6f5}.p3 div{position:absolute;inset:auto 0 22cqw;display:flex;justify-content:center}.p3 img{width:56cqw;margin:0 -3cqw}
+.end{padding-top:90px;display:grid;justify-items:center;gap:70px;text-align:center}
+@media(max-width:860px){
+.top .button.back{display:inline-flex}
+main section.intro{grid-template-columns:1fr;align-content:end;padding-top:90px}
+.intro .hero-logo{width:min(100%,44svh)}
+.flip-stage{grid-template-columns:1fr;align-content:center;gap:0}
+.flip-mark{max-height:52svh}
+.tiles{grid-template-columns:1fr 1fr}.tiles figcaption{font-size:18px;padding:14px 18px 18px}
+.swatches{flex-direction:column;height:760px}
+.swatches button{padding:14px var(--edge) 14px 108px;justify-content:center}
+.swatches img,.swatches button:hover img,.swatches button:focus-visible img{width:78px;left:18px;top:50%;translate:0 -50%}
+.type-row,.poster-row{grid-template-columns:1fr}
+.wear img{width:150%;max-width:none;margin-left:-14%}
+.wear{overflow:clip}
+}
+@media(prefers-reduced-motion:reduce){.flip{height:100svh}}

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ПАРА, рамен-бар на двох</title>
+<meta name="description" content="Концепт рамен-бару ПАРА: п'ять бульйонів, шість пар місць за стійкою. Зберіть дві миски й оберіть місця поруч.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#db2b1b">
+<link rel="icon" href="brand/para-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Murecho:wght@400..700&display=swap">
+<link rel="stylesheet" href="css/para.css">
+<link rel="preload" as="image" href="img/tonkotsu.webp" fetchpriority="high">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">До змісту</a>
+<canvas class="broth" aria-hidden="true"></canvas>
+
+<header class="top">
+  <a class="top-logo" href="#main" data-logo="wordmark" data-title="ПАРА, на початок"></a>
+  <nav aria-label="Головна навігація">
+    <a href="#broths">Бульйони</a>
+    <a href="#menu">Меню</a>
+    <a href="brand.html">Айдентика</a>
+  </nav>
+  <a class="button small" href="#table">Вибрати місця</a>
+</header>
+
+<main id="main">
+  <section class="hero" data-theme="tomato">
+    <h1 class="hero-logo"><span class="wide" data-logo="wordmark"></span><span class="tall" data-logo="stacked"></span><span class="sr">ПАРА, рамен-бар на двох</span></h1>
+    <div class="hero-bowl"><img src="img/tonkotsu.webp" width="960" height="960" alt="Миска рамену тонкоцу, вигляд згори" fetchpriority="high"></div>
+    <canvas class="hero-steam" aria-hidden="true"></canvas>
+    <p class="hero-text">Рамен-бар, де все по двоє: дві палички, дві миски, два стільці поруч.</p>
+    <div class="hero-actions"><a class="button" href="#broths">Зібрати пару мисок</a></div>
+  </section>
+
+  <section class="trio" aria-label="Три значення слова пара">
+    <div class="trio-stage">
+      <svg class="trio-lines" viewBox="0 0 1000 1000" fill="none" stroke="currentColor" stroke-width="44" stroke-linecap="round" aria-hidden="true"><path/><path/></svg>
+      <img class="trio-bowl one" src="img/shoyu.webp" width="960" height="960" alt="" loading="lazy">
+      <img class="trio-bowl two" src="img/miso.webp" width="960" height="960" alt="" loading="lazy">
+      <ol class="trio-steps">
+        <li><h2>Пара паличок</h2><p>Дві прямі лінії. З них починається кожна миска.</p></li>
+        <li><h2>Пара над мискою</h2><p>Доки вона підіймається, рамен саме такий, яким має бути.</p></li>
+        <li><h2>Пара за столом</h2><p>Стільці в нас стоять по двоє. Прийти самому теж можна: другий для куртки.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="wheel" id="broths" aria-label="Бульйони" aria-roledescription="карусель">
+    <div class="wheel-stage"></div>
+    <div class="wheel-copy" aria-live="polite"></div>
+    <div class="wheel-nav"><div class="wheel-tabs" role="group" aria-label="Обрати бульйон"></div></div>
+  </section>
+
+  <section class="menu" id="menu" data-theme="cherry">
+    <div class="menu-head"><h2>Усе меню</h2><div class="menu-tools"><div class="views" role="group" aria-label="Вигляд меню"><button type="button" data-view="table" aria-pressed="true">На столі</button><button type="button" data-view="list" aria-pressed="false">Списком</button></div><div class="chips filters" role="group" aria-label="Фільтр меню"></div></div></div>
+    <div class="spin" data-view="all" role="group" aria-label="Стіл зі стравами">
+      <div class="spin-shade" aria-hidden="true"></div>
+      <img class="spin-ring" src="img/ring.webp" width="1800" height="1800" alt="" draggable="false" loading="lazy">
+      <div class="spin-light" aria-hidden="true"></div>
+      <div class="spin-center" aria-hidden="true"></div>
+      <div class="spin-bowls"></div>
+      <canvas class="spin-garnish" aria-hidden="true"></canvas>
+      <canvas class="spin-steam" aria-hidden="true"></canvas>
+      <div class="spin-close" aria-live="polite"></div>
+      <div class="spin-hint"><button type="button" class="spin-pause" aria-label="Зупинити стіл" aria-pressed="false"></button><p>Покрутіть стіл і торкніться страви</p></div>
+      <button type="button" class="spin-back">Увесь стіл</button>
+    </div>
+    <ul class="menu-list" hidden></ul>
+    <img class="menu-peek" alt="" aria-hidden="true">
+  </section>
+
+  <section class="place" data-theme="cherry">
+    <div class="place-frame"><img src="img/bar.webp" width="1536" height="864" alt="Стійка рамен-бару: дві миски рамену, що парують, і два стільці" loading="lazy"></div>
+    <h2>Дванадцять стільців.<br>Шість пар.</h2>
+  </section>
+
+  <section class="table" id="table" data-theme="tomato">
+    <h2>Де сядете?</h2>
+    <form class="booking">
+      <fieldset><legend>День</legend><div class="chips days"></div></fieldset>
+      <fieldset><legend>Час</legend><div class="chips times"></div></fieldset>
+      <fieldset class="seats"><legend>Пара місць за стійкою</legend><div class="counter"></div><p class="seats-key"><span class="key free"></span>вільно <span class="key taken"></span>зайнято</p></fieldset>
+      <div class="booking-end"><p class="booking-sum" aria-live="polite"></p><button class="button" type="submit">Надрукувати талон</button></div>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-logo" data-logo="wordmark"></div>
+  <div class="foot-row">
+    <p>Щодня з 12:00 до 22:00</p>
+    <p>Концепт рамен-бару. Заклад, страви й ціни вигадані, фото згенеровані.</p>
+    <a href="brand.html">Як зроблена айдентика</a>
+    <a href="https://whxrxmysxxl.github.io/#concepts">Портфоліо автора</a>
+  </div>
+</footer>
+
+<aside class="tray" aria-label="Ваша пара мисок" hidden>
+  <button type="button" class="slot" data-slot="0"></button>
+  <button type="button" class="slot" data-slot="1"></button>
+  <p class="tray-text" aria-live="polite"></p>
+  <a class="button small" href="#table">Вибрати місця</a>
+</aside>
+
+<dialog class="ticket" aria-labelledby="ticket-title">
+  <div class="ticket-paper"></div>
+  <form method="dialog"><button class="button">Закрити талон</button></form>
+</dialog>
+</body>
+</html>
