@@ -197,11 +197,7 @@ html.preview-open{overflow:hidden;scrollbar-gutter:stable}
 .concept-para{grid-template-columns:minmax(280px,.8fr) minmax(0,1.65fr)}
 .concept-para .concept-stage{order:1;min-height:560px;background:radial-gradient(circle at 20% 15%,#ffe0e8,transparent 60%),#ffa9bf}
 .concept-kupy .concept-stage{min-height:560px;background:linear-gradient(180deg,#2f9bff,#a9dcff 62%,#cfe58c)}
-.concept-rano .concept-stage{min-height:600px;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.6cqw;padding:48px 3.6cqw;background:linear-gradient(105deg,#ffe36b 0 46%,#4a1f58 46%)}
-.poster-shot{width:100%;border-radius:10px;box-shadow:0 30px 48px -26px #1d0720e0}
-.poster-shot:nth-child(1){transform:rotate(-3deg)}
-.poster-shot:nth-child(2){transform:translateY(-20px) rotate(1.5deg)}
-.poster-shot:nth-child(3){transform:rotate(3deg)}
+.concept-rano .concept-stage{min-height:560px;background:radial-gradient(circle at 82% 88%,#ff875c,transparent 58%),#ffe36b}
 :is(.concept-stage,.brova-stage,.work-thumbs) button:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 7px #0a66c2}
 
 #pricing>summary{padding:22px 0;border-block:1px solid var(--line-2);cursor:pointer;font:600 18px/1.4 var(--sans)}
@@ -210,7 +206,6 @@ html.preview-open{overflow:hidden;scrollbar-gutter:stable}
 
 @media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
   .panel-shot:hover{transform:translateY(-5px)}
-  .poster-shot:hover{transform:translateY(-10px) rotate(0)}
   .concept:hover .web-shot{transform:translateY(-52%) scale(1.02)}
   .concept:hover .phone-shot{transform:translateY(-4%)}
 }
@@ -223,10 +218,9 @@ html.preview-open{overflow:hidden;scrollbar-gutter:stable}
 }
 @media(max-width:760px){
   .concept-grid,.concept-wide{grid-template-columns:minmax(0,1fr)}
-  .concept-wide .concept-stage,.concept-rano .concept-stage{min-height:0}
+  .concept-wide .concept-stage{min-height:0}
   .concept-para .concept-stage{order:0}
-  :is(.concept-para,.concept-kupy) .concept-stage{aspect-ratio:1.28}
-  .concept-rano .concept-stage{padding:44px 5cqw 40px}
+  :is(.concept-rano,.concept-para,.concept-kupy) .concept-stage{aspect-ratio:1.28}
   .concept-info{padding:26px 22px 28px}
   .work-state{margin-bottom:28px}
   .brova-stage{min-height:0;padding:22px 18px 96px}

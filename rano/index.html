@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>РАНО, бублики й кава на виніс</title>
+<meta name="description" content="Концепт кав’ярні на виніс: збери свій бублик, вибери час і забери сніданок без черги. Що раніше, то дешевше.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1c0d2b">
+<link rel="icon" href="brand/rano-ring.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&display=swap">
+<link rel="stylesheet" href="css/rano.css">
+<link rel="modulepreload" href="js/three.min.js">
+</head>
+<body>
+<a class="skip" href="#posypka">До вибору бублика</a>
+<div class="stage" aria-hidden="true"><canvas></canvas><img class="still" src="brand/rano-ring.svg" alt="" hidden></div>
+
+<header class="top">
+  <a class="logo" href="#start"></a>
+  <nav class="steps" aria-label="Кроки замовлення">
+    <a href="#posypka">Посипка</a><a href="#nachynka">Начинка</a><a href="#chas">Час</a><a href="#zamovlennia">Замовлення</a>
+  </nav>
+  <a class="order" href="#zamovlennia"><span class="order-text"></span> <b class="order-price"></b></a>
+</header>
+
+<main class="day">
+  <section class="act" id="start" style="--len:150">
+    <div class="panel foot">
+      <div class="words" tabindex="-1">
+        <h1>Збери сніданок, забери без черги</h1>
+        <p>Свіжий бублик і кава на виніс, з 7:00 до 11:00. Що раніше прийдеш, то дешевше.</p>
+      </div>
+      <div class="tools"><a class="button" href="#pich">Зібрати бублик</a></div>
+    </div>
+  </section>
+
+  <section class="act" id="pich" style="--len:300">
+    <div class="panel side">
+      <div class="words" tabindex="-1">
+        <h2>Спершу окріп, потім вогонь</h2>
+        <p>Кожен бублик варимо пів хвилини і лише тоді саджаємо в піч. Тому скоринка хрумтить, а всередині він тягнеться.</p>
+      </div>
+      <div class="tools">
+        <p class="bake" aria-hidden="true">Ще сирий</p>
+        <div class="way">
+          <a class="back" href="#start" aria-label="Назад, на початок"></a>
+          <a class="button" href="#posypka">Дістати бублик</a>
+          <button class="button line stoke" type="button">Піддати жару</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="act" id="posypka" style="--len:170">
+    <div class="panel side">
+      <div class="words" tabindex="-1"><h2>Чим посипати?</h2><p class="topping-line"></p></div>
+      <div class="tools">
+        <fieldset class="picks"><legend class="quiet">Посипка</legend>
+          <label style="--dot:#2a2540"><input type="radio" name="topping" value="0" checked><span>Мак</span></label>
+          <label style="--dot:#ffe9b0"><input type="radio" name="topping" value="1"><span>Сезам</span></label>
+          <label style="--dot:#ffffff"><input type="radio" name="topping" value="2"><span>Сіль і кмин</span></label>
+          <label style="--dot:#ff5f95"><input type="radio" name="topping" value="3"><span>Вишнева глазур</span></label>
+        </fieldset>
+        <div class="way">
+          <a class="back" href="#pich" aria-label="Назад, до печі"></a>
+          <a class="button" href="#nachynka">Далі, до начинки</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="act" id="nachynka" style="--len:330">
+    <div class="panel side">
+      <div class="words" tabindex="-1"><h2>А всередину?</h2><p class="filling-line"></p></div>
+      <div class="tools">
+        <fieldset class="picks"><legend class="quiet">Начинка</legend>
+          <label style="--dot:#ff7f4d"><input type="radio" name="filling" value="0" checked><span>Лосось</span></label>
+          <label style="--dot:#ffc02e"><input type="radio" name="filling" value="1"><span>Яйце</span></label>
+          <label style="--dot:#7fc53a"><input type="radio" name="filling" value="2"><span>Город</span></label>
+        </fieldset>
+        <p class="hint">Начинка на ціну не впливає. Її робить час.</p>
+        <div class="way">
+          <a class="back" href="#posypka" aria-label="Назад, до посипки"></a>
+          <a class="button" href="#chas">Далі, вибрати час</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="act" id="chas" style="--len:364">
+    <div class="panel hour">
+      <div class="words" tabindex="-1" aria-live="polite"><h2>О котрій забереш?</h2><p></p></div>
+      <div class="tools dock">
+        <div class="sun">
+          <input type="range" min="0" max="24" step="1" value="0" aria-label="О котрій забереш">
+          <div class="hours" aria-hidden="true"><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span></div>
+        </div>
+        <div class="way">
+          <a class="back" href="#nachynka" aria-label="Назад, до начинки"></a>
+          <button class="button eat" type="button">Заберу о 7:00</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="act" id="zamovlennia" style="--len:0">
+    <div class="panel side">
+      <div class="words" tabindex="-1"><h2 class="done-title">Твій сніданок</h2></div>
+      <div class="tools">
+        <dl class="bill">
+          <div><dt>Бублик</dt><dd class="bill-topping"></dd></div>
+          <div><dt>Всередині</dt><dd class="bill-filling"></dd></div>
+          <div><dt>Кава</dt><dd>фільтр</dd></div>
+          <div><dt>Забрати</dt><dd class="bill-time"></dd></div>
+          <div class="sum"><dt>Разом</dt><dd class="bill-price"></dd></div>
+        </dl>
+        <p class="thanks" role="status"></p>
+        <div class="way">
+          <a class="back" href="#chas" aria-label="Назад, до часу"></a>
+          <button class="button place" type="button">Замовити</button>
+          <button class="button line wake" type="button">Завести будильник</button>
+        </div>
+        <p class="fair">Концепт: кав’ярня, меню й ціни вигадані. <a href="brand.html">Айдентика РАНО</a>, <a href="https://whxrxmysxxl.github.io/#concepts">портфоліо автора</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog class="alarm" aria-labelledby="alarm-title">
+  <form method="dialog">
+    <h2 id="alarm-title">Коли тебе будити?</h2>
+    <output class="alarm-time">7:40</output>
+    <p class="alarm-text"></p>
+    <fieldset>
+      <legend>Скільки часу треба на збори й дорогу</legend>
+      <label><input type="radio" name="before" value="20"><span>20 хв</span></label>
+      <label><input type="radio" name="before" value="40" checked><span>40 хв</span></label>
+      <label><input type="radio" name="before" value="60"><span>година</span></label>
+    </fieldset>
+    <a class="button dark" download="rano.ics">Зберегти будильник</a>
+    <p class="alarm-note">Збережеться подія для календаря з нагадуванням. Нікому нічого не надсилаємо, бублика ніхто не спече.</p>
+    <button class="close" value="close" aria-label="Закрити"></button>
+  </form>
+</dialog>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
